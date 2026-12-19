@@ -1,6 +1,6 @@
 # Ghostty. ~/.config/ghostty/config is a live symlink to this file. Reload with Ctrl+Shift+,
 font-family = Maple Mono NF
-font-size = 12
+font-size = 14
 
 window-decoration = false
 window-padding-x = 12

@@ -5,6 +5,7 @@
     ./repo.nix
     ./applications.nix
     ./desktop.nix
+    ./theme.nix
     ./terminal.nix
     ./neovim.nix
     ./zed.nix

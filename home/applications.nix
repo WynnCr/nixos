@@ -24,7 +24,9 @@ in
 
       # ── Everyday apps ──
       loupe # images
-      papers # PDFs
+      sioyek # PDFs
+      kooha # screen recording
+      impression # bootable USB creation
       cine # default video player (mpv-based, GTK4)
       mpv # CLI, for scripts and `mpv url`
       file-roller

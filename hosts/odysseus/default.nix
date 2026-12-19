@@ -14,6 +14,7 @@
     ../../modules/system/users.nix
     ../../modules/system/fonts.nix
     ../../modules/system/laptop.nix
+    ../../modules/system/security.nix
 
     ../../modules/desktop/niri.nix
     ../../modules/desktop/dux.nix
@@ -21,8 +22,10 @@
     ../../modules/desktop/portals.nix
     ../../modules/desktop/audio.nix
     ../../modules/desktop/services.nix
+    ../../modules/desktop/theming.nix
 
     ../../modules/applications/utilities.nix
+    ../../modules/applications/development.nix
   ];
 
   # Never change this after install; it is not the release you run.
