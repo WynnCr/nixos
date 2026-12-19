@@ -5,6 +5,7 @@
 
   programs.blip.enable = true; # file sharing
   programs.firefox.enable = true;
+  programs.appimage.enable = true;
 
   # Running generic Linux binaries (Mason LSPs, AppImages, cargo tools).
   programs.nix-ld.enable = true;
@@ -17,5 +18,9 @@
     unzip
     pciutils
     usbutils
+    gearlever
+    fuse
+    fuse3
+    appimage-run
   ];
 }
