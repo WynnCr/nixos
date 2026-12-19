@@ -82,6 +82,18 @@
       pull.rebase = true;
       user.email = "299551964+WynnCr@users.noreply.github.com";
       # user.name = "...";
+
+      # GitHub over HTTPS through gh (token is in the keyring, not in this repo). Set here
+      # because ~/.config/git/config is read-only, so `gh auth setup-git` cannot write it.
+      # The empty first entry clears any other helper.
+      credential."https://github.com".helper = [
+        ""
+        "${pkgs.gh}/bin/gh auth git-credential"
+      ];
+      credential."https://gist.github.com".helper = [
+        ""
+        "${pkgs.gh}/bin/gh auth git-credential"
+      ];
     };
   };
 }
