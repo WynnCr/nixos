@@ -8,6 +8,19 @@
       set -g fish_greeting # no greeting
     '';
 
+    functions = {
+      # `rebuild` = stage everything in the repo, then switch. Flakes only see files git
+      # knows about, so a brand-new file otherwise fails with "path does not exist".
+      # Extra arguments pass through, e.g. `rebuild --dry`.
+      rebuild = {
+        description = "git add -A in ~/nixos, then nh os switch";
+        body = ''
+          git -C ~/nixos add -A
+          and nh os switch $argv
+        '';
+      };
+    };
+
     interactiveShellInit = ''
       # vi key bindings, with jk to leave insert mode like in syahi
       fish_vi_key_bindings
@@ -25,8 +38,10 @@
       ll = "eza -lah --icons=auto --group-directories-first --git";
       lt = "eza --tree --level=2 --icons=auto";
       cat = "bat --paging=never";
-      rebuild = "sudo nixos-rebuild switch --flake ~/nixos#odysseus --accept-flake-config";
-      rebuild-test = "sudo nixos-rebuild test --flake ~/nixos#odysseus --accept-flake-config";
+      rebuild-test = "nh os test"; # apply now, not at boot; reverts on reboot
+      rebuild-dry = "nh os switch --dry"; # evaluate and show what would be built/fetched
+      sysdiff = "nvd diff /run/booted-system /run/current-system"; # what changed since boot
+      gens = "nixos-rebuild list-generations";
       rollback = "sudo nixos-rebuild switch --rollback";
       update = "nix flake update --flake ~/nixos"; # run by hand, never automatically
     };
@@ -42,6 +57,8 @@
       nb = "nix build";
       nd = "nix develop";
       ns = "nix shell nixpkgs#";
+      nr = "nix run nixpkgs#";
+      nse = "nix search nixpkgs";
     };
 
     plugins = [

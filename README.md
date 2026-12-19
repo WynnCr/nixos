@@ -30,7 +30,9 @@ sudo nixos-rebuild switch --flake .#odysseus --accept-flake-config
 The first evaluation is slow (a few minutes) because Sonora's flake fetches its Rust git
 dependencies at eval time. That is a download, not a compile. Later rebuilds reuse it.
 
-After the first build, `rebuild` and `update` are shell aliases.
+After the first build these shell commands exist: `rebuild` (stages the repo with `git add -A`, then
+`nh os switch`), `rebuild-test`, `rebuild-dry` (shows what would be built or fetched), `sysdiff` (package
+changes since boot), `gens` (generation list), `rollback`, and `update` (flake inputs, by hand only).
 
 ## First login
 

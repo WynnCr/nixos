@@ -9,6 +9,7 @@ in
       # ── Your apps (all prebuilt: Helium tarball, Sonora from Cachix; Motrix is a Flatpak, see docs/FLATPAK.md) ──
       inputs.helium.packages.${system}.helium
       inputs.sonora.packages.${system}.default
+      inputs.ardia.packages.${system}.default # secondary browser, Helium stays the default
     ]
     ++ (with pkgs; [
       nautilus

@@ -49,6 +49,13 @@
 
     blip.url = "github:blip-net/nix";
 
+    # Ardia browser: the flake repackages the official Linux tarball (no source build). Not
+    # following our nixpkgs: the package is written against nixos-unstable's attribute names,
+    # and its dependencies are all in cache.nixos.org either way. Only the final patchelf step
+    # runs locally (seconds). Stable channel only; the nightly shares the same profile, so try
+    # it by hand with `nix run github:ardia-browser/ardia#nightly` (quit Ardia first).
+    ardia.url = "github:ardia-browser/ardia";
+
     # Dux Shell 2.2.x from upstream (nixpkgs 26.11 still has 2.1.2). Deliberately NOT following
     # our nixpkgs: nix-cache.duxlabs.dev only has builds for the flake's own nixpkgs, so
     # following 26.11 would compile dux-qt-runtime locally. Remove this input and the package
