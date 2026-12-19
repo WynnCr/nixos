@@ -6,7 +6,7 @@ One flake: system (`hosts/nixos`) and user (`home/`, via Home Manager).
 |---|---|
 | niri, Dux Shell 2.1.2, Dux Greeter | nixpkgs nixos-26.11 (stable) (Hydra builds, downloads from cache.nixos.org) |
 | Polkit agent | Dux Shell's built-in one. Nothing else autostarts a polkit agent |
-| Ghostty (default terminal), Zed, Nautilus, Luciole, Motrix, Neovim | nixpkgs 26.11 (Motrix is the upstream AppImage, wrapped) |
+| Ghostty (default terminal), Zed, Nautilus, Luciole, Motrix, Neovim | nixpkgs 26.11 (Motrix is a Flatpak, see docs/FLATPAK.md) |
 | Helium | `amaanq/helium-flake`: upstream release tarball, only patched |
 | Sonora | `sonorahq/sonora/stable`, downloaded from `sonora.cachix.org` |
 | Luciole | `noctalia-dev/luciole/cachix` branch, downloaded from `noctalia.cachix.org` |

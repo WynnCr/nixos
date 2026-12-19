@@ -42,7 +42,7 @@ in
       "audio/mpeg" = "sonora.desktop";
       "audio/flac" = "sonora.desktop";
       "text/plain" = "dev.zed.Zed.desktop";
-      "x-scheme-handler/magnet" = "motrix.desktop";
+      "x-scheme-handler/magnet" = "net.agalwood.Motrix.desktop";
     }
     // lib.genAttrs videoTypes (_: cine); # Cine opens all video
   };

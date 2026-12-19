@@ -15,6 +15,7 @@
     ../../modules/system/fonts.nix
     ../../modules/system/laptop.nix
     ../../modules/system/security.nix
+    ../../modules/system/flatpak.nix
 
     ../../modules/desktop/niri.nix
     ../../modules/desktop/dux.nix

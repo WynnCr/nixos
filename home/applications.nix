@@ -6,12 +6,11 @@ in
 {
   home.packages =
     [
-      # ── Your apps (all prebuilt: Helium tarball, Sonora from Cachix, Motrix AppImage) ──
+      # ── Your apps (all prebuilt: Helium tarball, Sonora from Cachix; Motrix is a Flatpak, see docs/FLATPAK.md) ──
       inputs.helium.packages.${system}.helium
       inputs.sonora.packages.${system}.default
     ]
     ++ (with pkgs; [
-      motrix
       nautilus
 
       # ── Needed by niri / Dux Shell ──

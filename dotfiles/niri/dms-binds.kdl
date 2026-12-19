@@ -259,5 +259,5 @@ binds {
     Mod+Shift+Return hotkey-overlay-title="Files (Nautilus)" { spawn "nautilus"; }
     Mod+Z hotkey-overlay-title="Zed" { spawn "zeditor"; }
     Mod+Shift+M hotkey-overlay-title="Sonora" { spawn "sonora"; }
-    Mod+Shift+D hotkey-overlay-title="Motrix" { spawn "motrix"; }
+    Mod+Shift+D hotkey-overlay-title="Motrix" { spawn "flatpak" "run" "net.agalwood.Motrix"; }
 }
