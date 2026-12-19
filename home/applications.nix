@@ -41,5 +41,13 @@ in
       p7zip
       lazygit
       gh
+
+      # ── Capture and media tools ──
+      wf-recorder # simple wlroots-style screen recording from the CLI
+      ffmpeg
+      imagemagick
+      img2pdf
+      tesseract # OCR
+      zbar # QR / barcode reader (zbarimg)
     ]);
 }
