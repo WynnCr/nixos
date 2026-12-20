@@ -40,7 +40,7 @@
   ];
 
   # Skips regenerating the man-page search cache on every rebuild (saves time on each switch).
-  documentation.man.generateCaches = false;
+  documentation.man.cache.enable = false;
 
   nix.optimise.automatic = true;
   nix.gc = {
