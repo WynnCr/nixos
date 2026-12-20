@@ -10,4 +10,13 @@
   programs.ssh.extraConfig = ''
     AddKeysToAgent yes
   '';
+
+  # A crashing VM writes its whole guest RAM as a core dump (a QEMU crash made 2-3 GB each).
+  # Cap the total so crashes can never fill the disk; `coredumpctl` still works for the latest.
+  systemd.coredump.extraConfig = ''
+    MaxUse=1G
+    KeepFree=5G
+    ProcessSizeMax=512M
+    ExternalSizeMax=512M
+  '';
 }
