@@ -27,6 +27,7 @@
 
     ../../modules/applications/utilities.nix
     ../../modules/applications/development.nix
+    ../../modules/applications/virtualization.nix
   ];
 
   # Never change this after install; it is not the release you run.

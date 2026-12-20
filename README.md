@@ -79,6 +79,6 @@ Your GitHub repo `WynnCr/syahi-nvim` is behind the zip you gave me (no `lsp/` fo
 
 ## Layout
 
-`hosts/odysseus` (boot, networking, graphics, hardware), `modules/{system,desktop,applications}`
+`hosts/odysseus` (boot, networking, graphics, hardware), `modules/{system,desktop,applications}` (applications: utilities, development, virtualization)
 (NixOS), `home/` (Home Manager), `dotfiles/` (live-edited), `docs/RECOVERY.md`.
 The user name is set once in `flake.nix`. Update flake inputs by hand only: `update`, then `rebuild-test`.

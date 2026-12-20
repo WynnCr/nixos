@@ -22,8 +22,5 @@
     fuse
     fuse3
     appimage-run
-    vm-curator
-    virt-viewer
-    qemu
   ];
 }

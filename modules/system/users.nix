@@ -14,6 +14,7 @@
       "wheel"
       "video"
       "audio"
+      "kvm" # /dev/kvm access for QEMU
     ];
   };
 
