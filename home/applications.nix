@@ -31,6 +31,7 @@ in
       mpv # CLI, for scripts and `mpv url`
       file-roller
       seahorse
+      gnome-disk-utility # disks, partitions, SMART, benchmarks (udisks2 is already enabled)
 
       # ── Terminal tools ──
       btop
