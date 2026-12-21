@@ -67,6 +67,27 @@
         "type": "github"
       }
     },
+    "droidloom": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797500959,
+        "narHash": "sha256-GtJy3hz9p22aiu1NmwVL6tISE9u0EgrStFnI+jaUzMg=",
+        "owner": "denialwm",
+        "repo": "droidloom",
+        "rev": "800191bda6cf4e93cd7737e25ad802fc84cfa7c6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "denialwm",
+        "ref": "nixos",
+        "repo": "droidloom",
+        "type": "github"
+      }
+    },
     "dux-qt-runtime": {
       "inputs": {
         "nixpkgs": [
@@ -283,6 +304,7 @@
       "inputs": {
         "ardia": "ardia",
         "blip": "blip",
+        "droidloom": "droidloom",
         "dux-shell": "dux-shell",
         "helium": "helium",
         "home-manager": "home-manager",
