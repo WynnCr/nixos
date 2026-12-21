@@ -49,6 +49,15 @@
 
     blip.url = "github:blip-net/nix";
 
+    # Android apps in native Wayland windows. Its NixOS module repackages the project's
+    # released x86_64 packages (patchelf only, no compile). The module builds against OUR
+    # nixpkgs through `pkgs`, so its own nixpkgs input is only used for its packages output
+    # and can safely follow ours. Pinned to the `nixos` branch the project documents.
+    droidloom = {
+      url = "github:denialwm/droidloom/nixos";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Ardia browser: the flake repackages the official Linux tarball (no source build). Not
     # following our nixpkgs: the package is written against nixos-unstable's attribute names,
     # and its dependencies are all in cache.nixos.org either way. Only the final patchelf step

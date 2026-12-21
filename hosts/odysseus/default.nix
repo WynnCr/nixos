@@ -28,6 +28,7 @@
     ../../modules/applications/utilities.nix
     ../../modules/applications/development.nix
     ../../modules/applications/virtualization.nix
+    ../../modules/applications/android.nix
   ];
 
   # Never change this after install; it is not the release you run.
